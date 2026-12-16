@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Text, Backgrounds, Borders and Box Model | IWT Lab</title>
+  <link rel="stylesheet" href="assets/site.css">
+  
+</head>
+<body>
+  <header class="sitebar"><div class="brand">GAURANSH / IWT LAB</div><a href="index.html">Experiment index</a></header>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to all experiments</a>
+    <div class="kicker">Experiment 05 of 08</div>
+    <h1>CSS Text, Backgrounds, Borders and Box Model</h1>
+    <p class="lead">Use typography, colour, borders and spacing to explore the CSS box model and common units.</p>
+    <div class="identity"><span>Name: GAURANSH KAPOOR</span><span>Roll No.: 2610998547</span><span>Course: Introduction to Web Technologies</span></div>
+    <section class="panel" style="background:#f0f5ff">
+  <span class="pill">CSS Box Model</span><h2 style="font-family:Georgia,serif;text-align:center;color:#3157c8">Space around every element</h2>
+  <div style="max-width:760px;margin:24px auto;padding:24px;border:5px solid #3157c8;background:#fff;border-radius:14px">
+    <h3>Content area</h3><p style="line-height:1.8">This text sits inside the content region. The space between this text and the blue border is padding.</p>
+    <div style="width:60%;min-width:180px;padding:12px;margin:18px 0;border:2px dashed #d97706;background:#fff7e8">This inner panel has a percentage width and its own padding, border and margin.</div>
+    <p style="font-size:1rem;background:#e8f5ef;padding:10px">This text uses <code>1rem</code>.</p>
+    <p style="font-size:1.2em">This text uses <code>1.2em</code>.</p>
+    <p style="font-size:18px">This text uses <code>18px</code>.</p>
+  </div>
+  <p style="text-align:center;color:#5d6b82">The outside gap around the large white box is its margin.</p>
+</section>
+<section class="panel"><h2>Box model: inside to outside</h2><ol><li><b>Content:</b> the text, image or other material.</li><li><b>Padding:</b> space between content and border.</li><li><b>Border:</b> the visible edge around padding and content.</li><li><b>Margin:</b> space outside the border.</li></ol><h2>Measurement units</h2><ul><li><code>px</code> represents a CSS pixel.</li><li><code>em</code> is relative to the computed font size of the element.</li><li><code>rem</code> is relative to the root element's font size.</li><li><code>%</code> is relative to a relevant containing or reference value.</li></ul><p class="note">The universal rule <code>* { box-sizing: border-box; }</code> makes declared widths include padding and borders, which can simplify layout calculations.</p></section>
+  </main>
+  <footer class="sitefooter">GAURANSH KAPOOR · 2610998547 · Introduction to Web Technologies</footer>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Form, Product Table and Metadata | IWT Lab</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <meta name="description" content="A sample contact form and product catalogue demonstrating HTML forms, tables, a favicon and metadata.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 rx=%229%22 fill=%22%233157c8%22/%3E%3Ctext x=%2220%22 y=%2227%22 font-size=%2222%22 text-anchor=%22middle%22 fill=%22white%22%3EG%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="sitebar"><div class="brand">GAURANSH / IWT LAB</div><a href="index.html">Experiment index</a></header>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to all experiments</a>
+    <div class="kicker">Experiment 03 of 08</div>
+    <h1>Contact Form, Product Table and Metadata</h1>
+    <p class="lead">Combine common form controls with a structured table, browser icon and search metadata.</p>
+    <div class="identity"><span>Name: GAURANSH KAPOOR</span><span>Roll No.: 2610998547</span><span>Course: Introduction to Web Technologies</span></div>
+    <section class="panel">
+  <span class="pill">HTML Forms</span><h2>Send a message</h2>
+  <form action="#" method="get">
+    <label for="visitor">Your name</label><input id="visitor" name="visitor" type="text" placeholder="Enter your name" required>
+    <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+    <p><b>Preferred reply method</b></p>
+    <label><input type="radio" name="reply" value="email" checked> Email</label>
+    <label><input type="radio" name="reply" value="phone"> Phone</label>
+    <p><b>Topics of interest</b></p>
+    <label><input type="checkbox" name="topic" value="updates"> Product updates</label>
+    <label><input type="checkbox" name="topic" value="offers"> Special offers</label>
+    <label for="reason">Reason for contact</label><select id="reason" name="reason"><option>General question</option><option>Order support</option><option>Feedback</option></select>
+    <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message"></textarea>
+    <p><button type="submit">Submit sample form</button></p>
+  </form>
+  <p class="note">This is a front-end demonstration. It does not send or store messages because no server endpoint is connected.</p>
+</section>
+<section class="panel"><h2>Sample product catalogue</h2><table><caption style="text-align:left;font-weight:700;padding:10px 0">Study essentials and indicative prices</caption><thead><tr><th>Item</th><th>Section</th><th>Price</th></tr></thead><tbody><tr><td>Graph notebook</td><td>Stationery</td><td>₹95</td></tr><tr><td>Desk organiser</td><td>Accessories</td><td>₹240</td></tr><tr><td>USB study light</td><td>Electronics</td><td>₹390</td></tr></tbody></table></section>
+<section class="panel"><h2>What the page demonstrates</h2><p>Labels are connected to controls through matching <code>for</code> and <code>id</code> values. Radio buttons with the same <code>name</code> form one-choice group, while checkboxes allow multiple selections. The table uses a caption, header row and body rows.</p><p>The document head also contains a descriptive title, a meta description and a small inline SVG favicon.</p></section>
+  </main>
+  <footer class="sitefooter">GAURANSH KAPOOR · 2610998547 · Introduction to Web Technologies</footer>
+</body>
+</html>

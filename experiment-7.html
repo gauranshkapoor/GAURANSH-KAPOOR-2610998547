@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pseudo-Classes, Pseudo-Elements and Animation | IWT Lab</title>
+  <link rel="stylesheet" href="assets/site.css">
+  
+</head>
+<body>
+  <header class="sitebar"><div class="brand">GAURANSH / IWT LAB</div><a href="index.html">Experiment index</a></header>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to all experiments</a>
+    <div class="kicker">Experiment 07 of 08</div>
+    <h1>Pseudo-Classes, Pseudo-Elements and Animation</h1>
+    <p class="lead">Use interactive states, generated decoration, transitions and a simple keyframe animation.</p>
+    <div class="identity"><span>Name: GAURANSH KAPOOR</span><span>Roll No.: 2610998547</span><span>Course: Introduction to Web Technologies</span></div>
+    <section class="panel" style="text-align:center">
+  <span class="pill">Interactive CSS</span><h2 class="decorated-title">Small effects, clear feedback</h2>
+  <div class="effect-card"><p><strong>★ Feature card</strong></p><p>Its star is generated with <code>::before</code>. The heading underline is generated with <code>::after</code>.</p></div>
+  <button class="demo-button" type="button">Point to me, then press</button>
+  <div class="orbit" aria-label="A decorative animated circle"></div>
+  <p style="color:var(--muted)">The button responds to hover and active states. The circle moves using a keyframe animation.</p>
+</section>
+<section class="panel"><h2>CSS techniques</h2><ul><li><code>:hover</code> applies while the pointer is over an element.</li><li><code>:active</code> applies while an element is being activated.</li><li><code>::before</code> and <code>::after</code> add generated decorative content.</li><li><code>transition</code> smooths changes between style states.</li><li><code>@keyframes</code> defines stages used by the <code>animation</code> property.</li></ul><p class="note">The decoration is not the only source of information. A reduced-motion preference is respected in the stylesheet.</p></section>
+<style>
+.decorated-title::after{content:"";display:block;width:84px;height:4px;background:#e2a23a;margin:14px auto;border-radius:9px}
+.effect-card{max-width:520px;margin:24px auto;padding:22px;border:1px solid #dce3ee;border-radius:14px;background:white;position:relative}
+.effect-card::before{content:"✦";position:absolute;left:12px;top:8px;color:#d69b22}
+.demo-button{background:#3157c8;color:white;border:0;border-radius:9px;padding:13px 24px;cursor:pointer;transition:transform .2s,background .2s}
+.demo-button:hover{background:#18375c;transform:translateY(-3px) scale(1.04)}
+.demo-button:active{transform:scale(.96)}
+.orbit{width:42px;height:42px;border-radius:50%;background:#13a38b;margin:28px auto 12px;animation:drift 1.8s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-18px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orbit{animation:none}.demo-button{transition:none}}
+</style>
+  </main>
+  <footer class="sitefooter">GAURANSH KAPOOR · 2610998547 · Introduction to Web Technologies</footer>
+</body>
+</html>

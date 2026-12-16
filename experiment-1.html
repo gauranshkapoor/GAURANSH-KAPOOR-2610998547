@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Client–Server Architecture and HTTP | IWT Lab</title>
+  <link rel="stylesheet" href="assets/site.css">
+  
+</head>
+<body>
+  <header class="sitebar"><div class="brand">GAURANSH / IWT LAB</div><a href="index.html">Experiment index</a></header>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to all experiments</a>
+    <div class="kicker">Experiment 01 of 08</div>
+    <h1>Client–Server Architecture and HTTP</h1>
+    <p class="lead">A look at how web browsers request resources and how servers return them.</p>
+    <div class="identity"><span>Name: GAURANSH KAPOOR</span><span>Roll No.: 2610998547</span><span>Course: Introduction to Web Technologies</span></div>
+    <section class="panel">
+  <span class="pill">Aim</span>
+  <p>Understand how a browser and a web server exchange information, then identify the main parts of an HTTP request and response.</p>
+  <h2>Client–server exchange</h2>
+  <div class="grid" style="align-items:center;text-align:center">
+    <div class="panel" style="margin:0;background:#edf3ff"><h3>Client</h3><p>Browser asks for a resource</p></div>
+    <div><strong style="font-size:1.1rem">Request →</strong><br><strong style="font-size:1.1rem">← Response</strong><p class="kicker">HTTP</p></div>
+    <div class="panel" style="margin:0;background:#eaf8f4"><h3>Server</h3><p>Finds and returns the resource</p></div>
+  </div>
+  <h2>Example request</h2>
+  <pre>GET /home.html HTTP/1.1
+Host: example.test
+Accept: text/html</pre>
+  <h2>Example response</h2>
+  <pre>HTTP/1.1 200 OK
+Content-Type: text/html
+
+&lt;h1&gt;Welcome&lt;/h1&gt;</pre>
+</section>
+<section class="panel">
+  <h2>Important observations</h2>
+  <ul><li><b>GET</b> is generally used to retrieve a resource.</li><li><b>POST</b> is commonly used to submit information.</li><li><b>200</b> indicates success, <b>404</b> means a resource was not found, and <b>500</b> indicates a server-side error.</li></ul>
+  <h2>Procedure in browser tools</h2>
+  <ol><li>Open any webpage in a browser.</li><li>Open Developer Tools with F12 or Ctrl + Shift + I.</li><li>Select the Network panel and reload the page.</li><li>Choose a request and inspect its method, status, headers and response preview.</li></ol>
+  <p class="note">The request and response shown above are illustrative examples. Use the Network panel to observe actual traffic from your browser.</p>
+</section>
+  </main>
+  <footer class="sitefooter">GAURANSH KAPOOR · 2610998547 · Introduction to Web Technologies</footer>
+</body>
+</html>

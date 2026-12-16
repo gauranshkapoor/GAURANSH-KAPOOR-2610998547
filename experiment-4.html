@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internal and External CSS, Selectors and Specificity | IWT Lab</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/experiment4.css">
+  <style>
+    /* Internal stylesheet: these rules are intentionally compared with the external file. */
+    p.demo-copy{color:#087f8c}
+    .internal-note{background:#fff3cf;padding:12px;border-radius:8px}
+    #unique-heading{color:#213d83}
+  </style>
+</head>
+<body>
+  <header class="sitebar"><div class="brand">GAURANSH / IWT LAB</div><a href="index.html">Experiment index</a></header>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to all experiments</a>
+    <div class="kicker">Experiment 04 of 08</div>
+    <h1>Internal and External CSS, Selectors and Specificity</h1>
+    <p class="lead">Compare stylesheet locations and see how selector specificity affects the cascade.</p>
+    <div class="identity"><span>Name: GAURANSH KAPOOR</span><span>Roll No.: 2610998547</span><span>Course: Introduction to Web Technologies</span></div>
+    <section class="panel">
+  <span class="pill">CSS Cascade</span><h2 id="unique-heading">The same page, different selectors</h2>
+  <p class="demo-copy">This paragraph has a class and element selector. The internal rule for p.demo-copy is more specific than the external .demo-copy rule.</p>
+  <p class="internal-note">This notice is styled by an internal class rule.</p>
+  <p id="external-priority" style="color:#a21caf">This paragraph has an ID selector from the external file and an inline colour declaration.</p>
+  <div class="card-from-file"><h3>External stylesheet card</h3><p>The border, spacing and white surface come from assets/experiment4.css.</p></div>
+</section>
+<section class="panel"><h2>Selector reference</h2><table><thead><tr><th>Selector</th><th>Example</th><th>What it targets</th></tr></thead><tbody><tr><td>Element</td><td><code>p</code></td><td>Every paragraph</td></tr><tr><td>Class</td><td><code>.notice</code></td><td>Elements carrying that class</td></tr><tr><td>ID</td><td><code>#unique-heading</code></td><td>The element with that unique ID</td></tr><tr><td>Inline</td><td><code>style="..."</code></td><td>One element's inline declaration</td></tr></tbody></table><p class="note">For ordinary author styles, a more specific selector generally wins over a less specific one. When specificity is equal, source order matters. Inline styles usually outrank normal stylesheet declarations.</p></section>
+  </main>
+  <footer class="sitefooter">GAURANSH KAPOOR · 2610998547 · Introduction to Web Technologies</footer>
+</body>
+</html>

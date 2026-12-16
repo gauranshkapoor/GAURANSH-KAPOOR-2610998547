@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Grid and Static Website Deployment | IWT Lab</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>.tile{background:#fff;border:1px solid #dce3ee;border-radius:12px}.container{padding:0}.sitebar{margin:0}</style>
+</head>
+<body>
+  <header class="sitebar"><div class="brand">GAURANSH / IWT LAB</div><a href="index.html">Experiment index</a></header>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to all experiments</a>
+    <div class="kicker">Experiment 08 of 08</div>
+    <h1>Bootstrap Grid and Static Website Deployment</h1>
+    <p class="lead">Use the Bootstrap grid and utility classes, then review the steps for publishing a static site.</p>
+    <div class="identity"><span>Name: GAURANSH KAPOOR</span><span>Roll No.: 2610998547</span><span>Course: Introduction to Web Technologies</span></div>
+    <section class="panel">
+  <span class="pill">Bootstrap 5 Grid</span><h2>Responsive content blocks</h2>
+  <p>This section uses Bootstrap's container, row, column and utility classes. At medium widths and above, the first two panels sit side by side; on smaller screens each one uses the full row.</p>
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-12 col-md-6"><section class="tile p-3 h-100"><h3 class="h5">Learning</h3><p class="mb-0">A column that spans the full width on small screens and half the row at the medium breakpoint.</p></section></div>
+      <div class="col-12 col-md-6"><section class="tile p-3 h-100"><h3 class="h5">Practice</h3><p class="mb-0">Another responsive column with equal spacing.</p></section></div>
+      <div class="col-12"><section class="tile p-3 text-center"><h3 class="h5">Get in touch</h3><p class="mb-0">hello@example.test</p></section></div>
+    </div>
+  </div>
+</section>
+<section class="panel"><h2>Publishing with GitHub Pages</h2><ol><li>Create a repository on GitHub for the static website.</li><li>Add <code>index.html</code>, the eight experiment pages and the <code>assets</code> folder.</li><li>Commit the files to the repository's publishing branch.</li><li>Open the repository's Settings and select Pages.</li><li>Choose the branch and folder to publish, then save the setting.</li><li>Open the published URL and check that links and local file paths work.</li></ol><p class="note">This project is a static website. GitHub Pages can serve the HTML, CSS and image assets, but it does not run server-side application code. The Bootstrap stylesheet is loaded from a CDN, so an internet connection is needed for those framework styles.</p></section>
+  </main>
+  <footer class="sitefooter">GAURANSH KAPOOR · 2610998547 · Introduction to Web Technologies</footer>
+</body>
+</html>

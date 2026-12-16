@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Navigation with Flexbox | IWT Lab</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <style>@media(max-width:620px){.nav-links{flex-direction:column!important;gap:8px!important}nav[aria-label="Main navigation"]{align-items:flex-start!important;flex-direction:column!important}}</style>
+</head>
+<body>
+  <header class="sitebar"><div class="brand">GAURANSH / IWT LAB</div><a href="index.html">Experiment index</a></header>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to all experiments</a>
+    <div class="kicker">Experiment 06 of 08</div>
+    <h1>Responsive Navigation with Flexbox</h1>
+    <p class="lead">Build a navigation bar that changes arrangement at a smaller viewport width.</p>
+    <div class="identity"><span>Name: GAURANSH KAPOOR</span><span>Roll No.: 2610998547</span><span>Course: Introduction to Web Technologies</span></div>
+    <section class="panel" style="padding:0;overflow:hidden">
+  <nav aria-label="Main navigation" style="display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:#18375c;color:white;padding:20px 24px">
+    <strong style="font-size:1.25rem">Northstar</strong>
+    <div class="nav-links" style="display:flex;gap:20px;flex-wrap:wrap"><a style="color:white" href="#overview">Overview</a><a style="color:white" href="#features">Features</a><a style="color:white" href="#contact">Contact</a></div>
+  </nav>
+  <div style="padding:28px"><h2 id="overview">A layout that adjusts to its space</h2><p>Flexbox places the brand and navigation links along the main axis. Resize the window to see the example reorganise.</p><div class="grid" id="features"><div class="panel" style="margin:0"><h3>Flexible</h3><p>Items can wrap when the row becomes narrow.</p></div><div class="panel" style="margin:0"><h3>Readable</h3><p>Spacing stays consistent through the <code>gap</code> property.</p></div></div><p id="contact" style="margin-top:24px">Contact section · hello@example.test</p></div>
+</section>
+<section class="panel"><h2>Responsive CSS used by this demo</h2><pre>@media (max-width: 620px) {
+  nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}</pre><p>The viewport meta tag is included in the page head. The main content uses a maximum width so it does not stretch excessively on large screens, while the media query changes the navigation arrangement on smaller screens.</p><p class="note">Test the page by resizing your browser or switching on the device toolbar in Developer Tools.</p></section>
+  </main>
+  <footer class="sitefooter">GAURANSH KAPOOR · 2610998547 · Introduction to Web Technologies</footer>
+</body>
+</html>
